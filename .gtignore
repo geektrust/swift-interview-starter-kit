@@ -1,0 +1,12 @@
+.theia/
+.vscode/
+.build/
+.swiftpm/
+.gitignore
+.gtignore
+README.md
+LICENSE
+Package.swift
+Package.resolved
+run.sh
+run_unittests.sh
